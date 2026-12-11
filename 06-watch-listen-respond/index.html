@@ -16,7 +16,8 @@
 <details class="resource-guide" open=""><summary>What do the resource labels mean?</summary><div class="resource-guide-grid"><div><strong>DISCOVER</strong><span>Magazine entry or Gateway presentation.</span></div><div><strong>SOURCE</strong><span>Original input or reference: video, article, document.</span></div><div><strong>WORK</strong><span>Classroom tasks, worksheets and answer keys.</span></div><div><strong>PRACTISE</strong><span>Interactive activities, games and AI-assisted training.</span></div><div><strong>GO FURTHER</strong><span>Extended materials for deeper exploration.</span></div></div><p>Labels tell you the purpose; the link description tells you what you will open. Not every entry has every type of resource. For magazine-only entries, use the magazine links above and the page reference provided.</p></details><div aria-label="Catalogue filters" class="controls"><div class="field"><label for="search">Search</label><input autocomplete="off" id="search" placeholder="Search titles or descriptions…" type="search"/></div><div class="field"><label for="section">Section</label><select id="section"><option value="all">All sections</option></select></div><div class="field"><label for="band">Level band</label><select id="band"><option value="all">All bands</option><option value="LB">LB · B1–B2</option><option value="MB">MB · B2–C1</option><option value="HB">HB · C1–C2</option><option value="unset">Not specified</option></select></div><div class="field"><label for="availability">Resources</label><select id="availability"><option value="all">All entries</option><option value="linked">Individual links available</option><option value="unlinked">No individual link yet</option><option value="DISCOVER">DISCOVER · Magazine / presentation</option><option value="SOURCE">SOURCE · Input / reference</option><option value="WORK">WORK · Tasks / worksheets</option><option value="PRACTISE">PRACTISE · Interactive practice</option><option value="GO FURTHER">GO FURTHER · Extended materials</option></select></div><div class="field"><label for="scope">Coverage</label><select id="scope"><option value="all">All materials</option><option value="mag">In the magazine</option><option value="cat">Catalogue only</option></select></div></div>
 <div class="filterline"><span aria-live="polite" id="results" role="status"></span><button class="reset" id="reset" type="button">Clear filters</button></div><nav aria-label="Jump to section" class="nav" id="section-nav"></nav><div id="catalogue"></div><noscript><p class="empty">Enable JavaScript in your browser to use this catalogue.</p></noscript><div class="note"><p><strong>Level bands:</strong> LB = B1–B2 · MB = B2–C1 · HB = C1–C2. Level bands indicate the likely communicative and linguistic demand.</p><p>The current issue contains one developed activity. Page references follow the PDF order. The Discover link opens the magazine PDF; turn to page 4. External link permissions have not been tested.</p><p>All seven original menu sections are retained. The two video links point to the same episode. Separate classroom worksheets and interactive activities are not yet linked in the supplied issue.</p></div></main>
 <footer><div class="shell"><span>Gloria Hidalgo-Machirant (EOI Alzira) · With assistance from ChatGPT</span><a href="https://www.glohima.com/" rel="noopener noreferrer" target="_blank">www.glohima.com</a><span>Upwards and Forwards</span></div></footer>
-<script id="gateway-catalogue-data" type="application/json">{
+<script id="gateway-catalogue-data" type="application/json">
+{
   "schema": "gateway-resource-catalogue/v1",
   "author": "Gloria Hidalgo-Machirant",
   "authorAffiliation": "EOI Alzira",
@@ -114,6 +115,72 @@
           "kind": "extended"
         }
       ]
+    },
+    {
+      "id": "06-002",
+      "title": "Christmas in Europe — Rick Steves",
+      "section": "travel",
+      "bands": [
+        "LB",
+        "HB"
+      ],
+      "topic": "European Christmas traditions; travel documentary",
+      "description": "Potential material — approved for future development. Recovered references await review; classroom-ready materials are not confirmed.",
+      "magazinePage": null,
+      "featuredInMagazine": false,
+      "status": "potential",
+      "links": [
+        {
+          "kind": "source",
+          "label": "Official programme page",
+          "url": "https://www.ricksteves.com/tv-programmers/specials/christmas"
+        },
+        {
+          "kind": "source",
+          "label": "C1 presentation (unreviewed)",
+          "url": "https://docs.google.com/presentation/d/1ki2Vsiryd-4mlnh0jS2OKpC_LeSAjGrKFJMwA3ODlrI/edit"
+        },
+        {
+          "kind": "source",
+          "label": "B2 document (unreviewed)",
+          "url": "https://docs.google.com/document/d/1ev6EZKN5ce4-h-IiLUBVfFMMaMR7lb8xRuIPUP15xE0/edit"
+        }
+      ]
+    },
+    {
+      "id": "06-003",
+      "title": "The Silk Road — Joanna Lumley’s Silk Road Adventure",
+      "section": "travel",
+      "bands": [
+        "HB"
+      ],
+      "topic": "Four-part travel documentary; possible episode-based development",
+      "description": "Potential material — approved for future development. Recovered references await review; classroom-ready materials are not confirmed.",
+      "magazinePage": null,
+      "featuredInMagazine": false,
+      "status": "potential",
+      "links": [
+        {
+          "kind": "source",
+          "label": "Episode guide",
+          "url": "https://www.tvmaze.com/shows/38458/joanna-lumleys-silk-road-adventure/episodeguide"
+        },
+        {
+          "kind": "source",
+          "label": "ITV excerpt — Discovering the Last Silk Loom in Venice",
+          "url": "https://www.youtube.com/watch?v=ZbwTW_PrwuI"
+        },
+        {
+          "kind": "source",
+          "label": "Widescreen presentation (unreviewed)",
+          "url": "https://docs.google.com/presentation/d/1hhBTjEveh445NiYTJw3RV6-FAUFrwNfx4qALnZxD-CE/edit"
+        },
+        {
+          "kind": "source",
+          "label": "Original presentation (unreviewed)",
+          "url": "https://docs.google.com/presentation/d/1-aSITPRRiBiTQI1tPM3K3CDnO7fpCotnF43twxgOQNg/edit"
+        }
+      ]
     }
   ],
   "source": {
@@ -121,7 +188,8 @@
     "pages": 5,
     "notes": "All seven sections from page 3 retained. Page references follow PDF order. Two video URLs refer to the same episode. The extended material is registered as labelled in the source; separate classroom and interactive links are not supplied."
   }
-}</script>
+}
+</script>
 <script>
 'use strict';
 const data=JSON.parse(document.getElementById('gateway-catalogue-data').textContent);const $=id=>document.getElementById(id);const el=(tag,cls,text)=>{let n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
