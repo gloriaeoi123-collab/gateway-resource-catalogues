@@ -16,8 +16,7 @@
 <details class="resource-guide" open=""><summary>What do the resource labels mean?</summary><div class="resource-guide-grid"><div><strong>DISCOVER</strong><span>Magazine entry or Gateway presentation.</span></div><div><strong>SOURCE</strong><span>Original input or reference: video, article, document.</span></div><div><strong>WORK</strong><span>Classroom tasks, worksheets and answer keys.</span></div><div><strong>PRACTISE</strong><span>Interactive activities, games and AI-assisted training.</span></div><div><strong>GO FURTHER</strong><span>Extended materials for deeper exploration.</span></div></div><p>Labels tell you the purpose; the link description tells you what you will open. Not every entry has every type of resource. For magazine-only entries, use the magazine links above and the page reference provided.</p></details><div aria-label="Catalogue filters" class="controls"><div class="field"><label for="search">Search</label><input autocomplete="off" id="search" placeholder="Search titles or descriptions…" type="search"/></div><div class="field"><label for="section">Section</label><select id="section"><option value="all">All sections</option></select></div><div class="field"><label for="band">Level band</label><select id="band"><option value="all">All bands</option><option value="LB">LB · B1–B2</option><option value="MB">MB · B2–C1</option><option value="HB">HB · C1–C2</option><option value="unset">Not specified</option></select></div><div class="field"><label for="availability">Resources</label><select id="availability"><option value="all">All entries</option><option value="linked">Individual links available</option><option value="unlinked">No individual link yet</option><option value="DISCOVER">DISCOVER · Magazine / presentation</option><option value="SOURCE">SOURCE · Input / reference</option><option value="WORK">WORK · Tasks / worksheets</option><option value="PRACTISE">PRACTISE · Interactive practice</option><option value="GO FURTHER">GO FURTHER · Extended materials</option></select></div><div class="field"><label for="scope">Coverage</label><select id="scope"><option value="all">All materials</option><option value="mag">In the magazine</option><option value="cat">Catalogue only</option></select></div></div>
 <div class="filterline"><span aria-live="polite" id="results" role="status"></span><button class="reset" id="reset" type="button">Clear filters</button></div><nav aria-label="Jump to section" class="nav" id="section-nav"></nav><div id="catalogue"></div><noscript><p class="empty">Enable JavaScript in your browser to use this catalogue.</p></noscript><div class="note"><p><strong>Level bands:</strong> LB = B1–B2 · MB = B2–C1 · HB = C1–C2. Where the source uses (+), the band remains unspecified.</p><p>All 56 project paths are featured in the magazine. Page references follow the PDF order. Extended material labels without actual links are shown as not yet linked. External link permissions have not been tested.</p><p>Oceanography is grouped under Science. Places Worth Exploring is called Travel Sparks in the issue menu. Empty project templates are not counted as materials. Make and Create is retained for future resources.</p></div></main>
 <footer><div class="shell"><span>Gloria Hidalgo-Machirant (EOI Alzira) · With assistance from ChatGPT</span><a href="https://www.glohima.com/" rel="noopener noreferrer" target="_blank">www.glohima.com</a><span>Upwards and Forwards</span></div></footer>
-<script id="gateway-catalogue-data" type="application/json">
-{
+<script id="gateway-catalogue-data" type="application/json">{
   "schema": "gateway-resource-catalogue/v1",
   "issue": 3,
   "title": "Project Paths",
@@ -1863,6 +1862,52 @@
         }
       ],
       "pendingLinks": []
+    },
+    {
+      "id": "03-r19-ai",
+      "title": "Artificial Intelligence and Transhumanism",
+      "section": "science",
+      "bands": [
+        "HB"
+      ],
+      "bandLabel": "HB",
+      "description": "Explore the scientific possibilities and implications of artificial intelligence, including transhumanism. Original focus and potential separation of the two topics await review. Recovered inventory materials and accessibility await review.",
+      "magazinePage": null,
+      "featuredInMagazine": false,
+      "status": "potential",
+      "links": [
+        {
+          "kind": "work",
+          "label": "Inventory — Artificial Intelligence - Glohima - C1 - 8.5/11 -  BDB - A Universe of Science (awaiting review)",
+          "url": "https://docs.google.com/presentation/d/1kEX4oSAgnzkK0-OQpMjTDBuqh0NmRgl9FHGSVHaHPGM/edit?usp=drivesdk"
+        },
+        {
+          "kind": "work",
+          "label": "Inventory — Artificial Intelligence - Glohima - C1 - BDB - A Universe of Science (awaiting review)",
+          "url": "https://docs.google.com/presentation/d/1IBAux2sQ0c853SRxADy52jzug8O4TxWfDGjXBlH_Evc/edit?usp=drivesdk"
+        },
+        {
+          "kind": "work",
+          "label": "Inventory — Transhumanism and AI - Portrait -  8.5/11 - C1 BDB - A Universe of Science - glohima (awaiting review)",
+          "url": "https://docs.google.com/presentation/d/1nohZionEwW3SP4spsnvrSLJAXsGr3PvDW5nrPXdwDws/edit?usp=drivesdk"
+        },
+        {
+          "kind": "work",
+          "label": "Inventory — Transhumanism and AI - 16:9 - C1 BDB - A Universe of Science - glohima (awaiting review)",
+          "url": "https://docs.google.com/presentation/d/14xoYiQoRJa_DD7vXh86yvFiiUK_xDe1WGwE18AKx2zY/edit?usp=drivesdk"
+        },
+        {
+          "kind": "go-further",
+          "label": "Related resource — Card 15 · When AI Takes Your Job",
+          "url": "../05-take-the-floor/index.html#05-r221"
+        },
+        {
+          "kind": "go-further",
+          "label": "Related resource — Card 03 · Trust the Algorithm",
+          "url": "../05-take-the-floor/index.html#05-r209"
+        }
+      ],
+      "pendingLinks": []
     }
   ],
   "source": {
@@ -1870,8 +1915,7 @@
     "pages": 28,
     "notes": "Page references follow PDF order. Empty templates omitted; bands marked (+) left unspecified. Oceanography grouped within Science. Places Worth Exploring is titled Travel Sparks on page 2."
   }
-}
-</script>
+}</script>
 <script>
 'use strict';
 const data=JSON.parse(document.getElementById('gateway-catalogue-data').textContent);const $=id=>document.getElementById(id);const el=(tag,cls,text)=>{let n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
