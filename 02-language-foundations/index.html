@@ -15,7 +15,8 @@
 <details class="resource-guide" open=""><summary>What do the resource labels mean?</summary><div class="resource-guide-grid"><div><strong>DISCOVER</strong><span>Magazine entry or Gateway presentation.</span></div><div><strong>SOURCE</strong><span>Original input or reference: video, article, document.</span></div><div><strong>WORK</strong><span>Classroom tasks, worksheets and answer keys.</span></div><div><strong>PRACTISE</strong><span>Interactive activities, games and AI-assisted training.</span></div><div><strong>GO FURTHER</strong><span>Extended materials for deeper exploration.</span></div></div><p>Labels tell you the purpose; the link description tells you what you will open. Not every entry has every type of resource. For magazine-only entries, use the magazine links above and the page reference provided.</p></details><div aria-label="Catalogue filters" class="controls"><div class="field"><label for="search">Search</label><input autocomplete="off" id="search" placeholder="Search titles, topics or sections…" type="search"/></div><div class="field"><label for="section">Section</label><select id="section"><option value="all">All sections</option></select></div><div class="field"><label for="band">Level band</label><select id="band"><option value="all">All bands</option><option value="LB">LB · B1–B2</option><option value="MB">MB · B2–C1</option><option value="HB">HB · C1–C2</option><option value="unset">Not specified</option></select></div><div class="field"><label for="availability">Resources</label><select id="availability"><option value="all">All entries</option><option value="linked">Individual links available</option><option value="unlinked">No individual link yet</option><option value="DISCOVER">DISCOVER · Magazine / presentation</option><option value="SOURCE">SOURCE · Input / reference</option><option value="WORK">WORK · Tasks / worksheets</option><option value="PRACTISE">PRACTISE · Interactive practice</option><option value="GO FURTHER">GO FURTHER · Extended materials</option></select></div><div class="field"><label for="scope">Coverage</label><select id="scope"><option value="all">All materials</option><option value="mag">In the magazine</option><option value="cat">Catalogue only</option></select></div></div>
 <div class="filterline"><span aria-live="polite" id="results" role="status"></span><button class="reset" id="reset" type="button">Clear filters</button></div><nav aria-label="Jump to section" class="nav" id="section-nav"></nav><div id="catalogue"></div><noscript><p class="empty">Enable JavaScript in your browser to use this catalogue.</p></noscript><div class="note"><p><strong>Level bands:</strong> LB = B1–B2 · MB = B2–C1 · HB = C1–C2. Unspecified bands remain unspecified.</p><p>Magazine page references follow the PDF order (8 Dec 2026). Links are reproduced from the supplied Supplement; access permissions are not tested.</p><p>Empty subsections and entries without resource links have been retained for future development.</p><p id="related-links"><strong>Related Gateway resources and original Supplement: </strong></p></div></main>
 <footer><div class="shell"><span>Gloria Hidalgo-Machirant (EOI Alzira) · With assistance from ChatGPT</span><a href="https://www.glohima.com/" rel="noopener noreferrer" target="_blank">www.glohima.com</a><span>Upwards and Forwards</span></div></footer>
-<script id="gateway-catalogue-data" type="application/json">{
+<script id="gateway-catalogue-data" type="application/json">
+{
   "schema": "gateway-resource-catalogue/v1",
   "issue": 2,
   "title": "Language Foundations",
@@ -4848,7 +4849,7 @@
         {
           "kind": "go-further",
           "label": "Resource Connections — Perception, Interpretation and Uncertainty",
-          "url": "https://drive.google.com/file/d/1HxL-_VmPsSMvv2nbKdg1VbjYuim1fkb0/view?usp=sharing"
+          "url": "https://drive.google.com/file/d/1HxL-_VmPsSMvv2nbKdg1VbjYuim1fkb0/view?usp=drive_link"
         }
       ],
       "pendingLinks": []
@@ -9124,7 +9125,7 @@
         "MB"
       ],
       "bandLabel": "MB",
-      "description": "Gateway Interactive — Reading. File path confirmed in the supplied repository listing; content and live access not verified.",
+      "description": "Gateway Interactive — Reading. File path confirmed in the supplied repository listing; content and live access not verified. Related recovered HB resource: The Mysterious Sandy Island (possible same subject; verify against the interactive reading). Explore how map errors can persist. Resource Connections: Perception, Interpretation and Uncertainty.",
       "magazinePage": null,
       "featuredInMagazine": false,
       "status": "listed",
@@ -9133,6 +9134,16 @@
           "label": "The Island That Wasn’t There — Reading (MB)",
           "kind": "interactive",
           "url": "https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/mb-01-reading-the-island-that-wasnt-there.html"
+        },
+        {
+          "kind": "source",
+          "label": "The Mysterious Sandy Island — former C1 document (related resource; awaiting review)",
+          "url": "https://docs.google.com/document/d/1jCclIQ__E8yunhKloTfAoai4Dn1S2G9buyR3n4-1kFY/edit?usp=drivesdk"
+        },
+        {
+          "kind": "go-further",
+          "label": "Resource Connections — Perception, Interpretation and Uncertainty",
+          "url": "https://drive.google.com/file/d/1HxL-_VmPsSMvv2nbKdg1VbjYuim1fkb0/view?usp=drive_link"
         }
       ],
       "pendingLinks": []
@@ -9477,7 +9488,7 @@
         {
           "kind": "go-further",
           "label": "Resource Connections — Perception, Interpretation and Uncertainty",
-          "url": "https://drive.google.com/file/d/1HxL-_VmPsSMvv2nbKdg1VbjYuim1fkb0/view?usp=sharing"
+          "url": "https://drive.google.com/file/d/1HxL-_VmPsSMvv2nbKdg1VbjYuim1fkb0/view?usp=drive_link"
         },
         {
           "kind": "go-further",
@@ -9619,7 +9630,8 @@
       "Blank bands remain unspecified. Missing links are not invented."
     ]
   }
-}</script>
+}
+</script>
 <script>
 'use strict';
 const data=JSON.parse(document.getElementById('gateway-catalogue-data').textContent);const $=id=>document.getElementById(id);const el=(tag,cls,text)=>{let n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
@@ -9632,7 +9644,7 @@ function resourceMatch(e,v){if(v==='all')return true;if(v==='linked'||v==='unlin
 function linkDescription(l){let s=l.label.replace(/^(discover|source|work|practise|go further)\s*·\s*/i,'');if(l.kind==='interactive'&&s==='Open')return 'Interactive activity';if(l.kind==='key-extra'&&s==='Key')return 'Answer key';if(l.kind==='storyline')return 'Basic storyline · '+s;if(l.kind==='initial-reading')return 'Initial reading · '+s;if(l.kind==='after-discussion')return 'Story ending · '+s;if(l.kind==='evidence')return 'Case evidence · '+s;if(l.kind==='pdf-task'&&s==='PDF')return 'Classroom PDF';if(l.kind==='go-further'&&s==='Open')return 'Extended materials';if(l.kind==='extended'&&/^(MB|HB|LB)$/.test(s))return 'Extended materials · '+s;if(s==='Open')return 'Open resource';if(l.kind==='video'&&!/video/i.test(s))return s+' · Video';return s;}
 function makeResourceLink(l){let a=makeLink(l);a.textContent=purpose(l)+' · '+linkDescription(l)+' ↗';return a;}
 function magazineNote(e){if(!inMagazine(e))return 'Catalogue only';let p=String(e.magazinePage||'');if(/^\d/.test(p))p=(p.includes('–')?'pp. ':'p. ')+p;return 'DISCOVER · In magazine'+(p?' · '+p:'');}
-function makeLink(link){let a=el('a','',link.label+' ↗');try{let u=new URL(link.url);if(['https:','http:'].includes(u.protocol))a.href=link.url}catch{}a.target='_blank';a.rel='noopener noreferrer';return a;}
+function makeLink(link){let a=el('a','',link.label+' ↗');try{let u=new URL(link.url,document.baseURI);if(['https:','http:'].includes(u.protocol))a.href=link.url}catch{}a.target='_blank';a.rel='noopener noreferrer';return a;}
 for(const link of data.magazineLinks)$('magazine-links').append(makeLink(link));for(const link of data.relatedLinks)$('related-links').append(makeLink(link));
 for(const s of data.sections){let o=el('option','', '\u00a0\u00a0'.repeat(s.depth-1)+s.title);o.value=s.id;$('section').append(o)}
 $('total').textContent=data.entries.length+' catalogue entries';
